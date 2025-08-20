@@ -1,0 +1,15 @@
+table_schema,table_name,column_name,data_type
+public,events,city,character varying
+public,events,created_by,integer
+public,events,date,date
+public,events,description,text
+public,events,id,integer
+public,events,title,character varying
+public,rsvps,event_id,integer
+public,rsvps,id,integer
+public,rsvps,status,character varying
+public,rsvps,user_id,integer
+public,users,created_at,timestamp without time zone
+public,users,email,character varying
+public,users,id,integer
+public,users,name,character varying
